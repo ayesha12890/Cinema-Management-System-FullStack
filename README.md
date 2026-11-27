@@ -15,9 +15,9 @@
 * **Department:** Department of Computer Science — Faculty of Information Technology
 * **Degree Program:** Bachelor of Science in Computer Science (BSCS)
 * **Course:** CS-311: Database Systems (Term Project)
-* **Submitted To:** Miss Duaa-e-Nadeem
-* **Group Leader:** Ayesha Farooq (SAP ID: `70150025`)
-* **Group Members:** Arslan Tariq (`70150012`), Hassan Ali (`70150018`), Zainab Malik (`70150030`)
+* **Submitted To:** Sadaf Ali
+* **Group Leader:** Ayesha Naz (SAP ID: `70180965`)
+* **Group Members:** Ashhad Raza (`70181357`), Ubaidullah Javed (`70180572`)
 * **Project Repository:** [https://github.com/ayesha12890/Cinema-Management-System-FullStack](https://github.com/ayesha12890/Cinema-Management-System-FullStack)
 
 ---
@@ -256,10 +256,9 @@ Cinema-Management-System-FullStack/
 
 ## 👨‍💻 Authors & Academic Credits
 
-* **Ayesha Farooq (Leader)** — *Database Architecture, EER Modeling, Master SQL Implementation, Flask API*
-* **Arslan Tariq** — *Relational Mapping, BCNF Normalization Proofs, WHERE Clause Formulation*
-* **Hassan Ali** — *SQL Joins & Subqueries Formulation, React Interactive Workbench*
-* **Zainab Malik** — *Literature Review (APA 7th), Project Scenario & Visio ERD Specifications*
+* **Ayesha Naz (Leader)** — *Overall System Architecture, Enhanced EER Modeling, Master DDL Script with Constraints, Flask API Integration (40% Contribution)*
+* **Ashhad Raza** — *Normalization Analysis up to BCNF, Relational Model Mapping, 30 WHERE Clause Queries & Execution Verification (30% Contribution)*
+* **Ubaidullah Javed** — *12 SQL Joins, 20 SQL Subqueries, Formal Introduction, Academic Literature Review (6 APA Citations), Project Scenario (30% Contribution)*
 
 **Department of Computer Science — The University of Lahore**  
-*Evaluated by: Miss Duaa-e-Nadeem*
+*Course Instructor: Sadaf Ali*

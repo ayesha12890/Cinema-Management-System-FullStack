@@ -1,0 +1,420 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1200" width="100%" height="100%" style="background-color: #0F172A; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <linearGradient id="headerGradCore" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="headerGradSub" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <linearGradient id="headerGradAssoc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C2D12"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <marker id="fk-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M 0 0 L 8 4 L 0 8 z" fill="#60A5FA" />
+    </marker>
+    <marker id="pk-dot" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto">
+      <circle cx="3" cy="3" r="3" fill="#FBBF24" />
+    </marker>
+  </defs>
+
+  <!-- Title Banner -->
+  <rect x="40" y="25" width="1840" height="70" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="65" y="60" font-size="20" font-weight="bold" fill="#F8FAFC">MICROSOFT SQL SERVER — DATABASE SCHEMA DIAGRAM (DBMS RELATIONAL MODEL)</text>
+  <text x="65" y="82" font-size="12" fill="#94A3B8">Database: <tspan fill="#60A5FA" font-weight="bold">CinemaDB_Project</tspan> | 19 Relations | Primary Keys (PK) &amp; Foreign Keys (FK) with Referential Integrity Constraints</text>
+  <text x="1480" y="62" font-size="13" font-weight="bold" fill="#F8FAFC">Student: Ayesha Naz (SAP: 70180965)</text>
+  <text x="1480" y="82" font-size="11" fill="#38BDF8">CS-311 Database Systems | Sadaf Ali</text>
+
+  <!-- TABLE 1: Customer (Top Left) -->
+  <g transform="translate(60, 120)" filter="url(#shadow)">
+    <rect width="250" height="230" rx="6" fill="#1E293B" stroke="#3B82F6" stroke-width="1.5"/>
+    <path d="M 0 6 A 6 6 0 0 1 6 0 L 244 0 A 6 6 0 0 1 250 6 L 250 28 L 0 28 Z" fill="url(#headerGradCore)"/>
+    <text x="12" y="20" font-size="13" font-weight="bold" fill="#FFFFFF">Customer [Core Entity]</text>
+    <g font-size="11" fill="#E2E8F0" transform="translate(12, 45)">
+      <text y="0" font-weight="bold" fill="#FBBF24">🔑 Customer_ID : INT [PK]</text>
+      <text y="18">First_Name : VARCHAR(50)</text>
+      <text y="36">Last_Name : VARCHAR(50)</text>
+      <text y="54">Email : VARCHAR(100) [UQ]</text>
+      <text y="72">Gender : CHAR(1)</text>
+      <text y="90">Date_Of_Birth : DATE</text>
+      <text y="108">Membership_Type : VARCHAR(20)</text>
+      <text y="126">Loyalty_Points : INT</text>
+      <text y="144">City : VARCHAR(50)</text>
+      <text y="162">Is_Active : BIT [DEFAULT 1]</text>
+    </g>
+  </g>
+
+  <!-- TABLE 2: Phone_Number (Below Customer) -->
+  <g transform="translate(60, 380)" filter="url(#shadow)">
+    <rect width="250" height="190" rx="6" fill="#1E293B" stroke="#64748B" stroke-width="1.5"/>
+    <path d="M 0 6 A 6 6 0 0 1 6 0 L 244 0 A 6 6 0 0 1 250 6 L 250 28 L 0 28 Z" fill="url(#headerGradAssoc)"/>
+    <text x="12" y="20" font-size="13" font-weight="bold" fill="#FFFFFF">Phone_Number [Multi-Valued]</text>
+    <g font-size="11" fill="#E2E8F0" transform="translate(12, 45)">
+      <text y="0" font-weight="bold" fill="#FBBF24">🔑 Phone_ID : INT [PK]</text>
+      <text y="18" fill="#60A5FA">🔗 Customer_ID : INT [FK]</text>
+      <text y="36">Phone_Number : VARCHAR(20)</text>
+      <text y="54">Phone_Type : VARCHAR(15)</text>
+      <text y="72">Country_Code : VARCHAR(5)</text>
+      <text y="90">Is_Primary : BIT</text>
+      <text y="108">Is_WhatsApp : BIT</text>
+      <text y="126">Created_At : DATETIME</text>
+    </g>
+  </g>
+
+  <!-- TABLE 3: Booking (Middle Left) -->
+  <g transform="translate(360, 120)" filter="url(#shadow)">
+    <rect width="260" height="230" rx="6" fill="#1E293B" stroke="#3B82F6" stroke-width="1.5"/>
+    <path d="M 0 6 A 6 6 0 0 1 6 0 L 254 0 A 6 6 0 0 1 260 6 L 260 28 L 0 28 Z" fill="url(#headerGradCore)"/>
+    <text x="12" y="20" font-size="13" font-weight="bold" fill="#FFFFFF">Booking [Transaction]</text>
+    <g font-size="11" fill="#E2E8F0" transform="translate(12, 45)">
+      <text y="0" font-weight="bold" fill="#FBBF24">🔑 Booking_ID : INT [PK]</text>
+      <text y="18" fill="#60A5FA">🔗 Customer_ID : INT [FK]</text>
+      <text y="36" fill="#60A5FA">🔗 Showtime_ID : INT [FK]</text>
+      <text y="54">Booking_Timestamp : DATETIME</text>
+      <text y="72">Total_Amount : DECIMAL(10,2)</text>
+      <text y="90">Payment_Method : VARCHAR(30)</text>
+      <text y="108">Payment_Status : VARCHAR(20)</text>
+      <text y="126">Discount_Applied : DECIMAL(6,2)</text>
+      <text y="144">Booking_Channel : VARCHAR(20)</text>
+      <text y="162">Confirmation_Code : VARCHAR(30)</text>
+    </g>
+  </g>
+
+  <!-- TABLE 4: Ticket (Below Booking) -->
+  <g transform="translate(360, 380)" filter="url(#shadow)">
+    <rect width="260" height="210" rx="6" fill="#1E293B" stroke="#3B82F6" stroke-width="1.5"/>
+    <path d="M 0 6 A 6 6 0 0 1 6 0 L 254 0 A 6 6 0 0 1 260 6 L 260 28 L 0 28 Z" fill="url(#headerGradCore)"/>
+    <text x="12" y="20" font-size="13" font-weight="bold" fill="#FFFFFF">Ticket [Physical Item]</text>
+    <g font-size="11" fill="#E2E8F0" transform="translate(12, 45)">
+      <text y="0" font-weight="bold" fill="#FBBF24">🔑 Ticket_ID : INT [PK]</text>
+      <text y="18" fill="#60A5FA">🔗 Booking_ID : INT [FK]</text>
+      <text y="36" fill="#60A5FA">🔗 Seat_ID : INT [FK]</text>
+      <text y="54">Ticket_Number : VARCHAR(30)</text>
+      <text y="72">Final_Price : DECIMAL(8,2)</text>
+      <text y="90">Ticket_Status : VARCHAR(20)</text>
+      <text y="108">Barcode_String : VARCHAR(100)</text>
+      <text y="126">Is_Scanned : BIT</text>
+      <text y="144">Scan_Timestamp : DATETIME</text>
+    </g>
+  </g>
+
+  <!-- TABLE 5: Showtime (Center Upper) -->
+  <g transform="translate(670, 120)" filter="url(#shadow)">
+    <rect width="260" height="230" rx="6" fill="#1E293B" stroke="#3B82F6" stroke-width="1.5"/>
+    <path d="M 0 6 A 6 6 0 0 1 6 0 L 254 0 A 6 6 0 0 1 260 6 L 260 28 L 0 28 Z" fill="url(#headerGradCore)"/>
+    <text x="12" y="20" font-size="13" font-weight="bold" fill="#FFFFFF">Showtime [Schedule]</text>
+    <g font-size="11" fill="#E2E8F0" transform="translate(12, 45)">
+      <text y="0" font-weight="bold" fill="#FBBF24">🔑 Showtime_ID : INT [PK]</text>
+      <text y="18" fill="#60A5FA">🔗 Movie_ID : INT [FK]</text>
+      <text y="36" fill="#60A5FA">🔗 Screen_ID : INT [FK]</text>
+      <text y="54">Show_Date : DATE</text>
+      <text y="72">Start_Time : TIME</text>
+      <text y="90">End_Time : TIME</text>
+      <text y="108">Base_Price : DECIMAL(8,2)</text>
+      <text y="126">Audio_Language : VARCHAR(30)</text>
+      <text y="144">Subtitle_Language : VARCHAR(30)</text>
+      <text y="162">Status : VARCHAR(20)</text>
+    </g>
+  </g>
+
+  <!-- TABLE 6: Seat (Center Middle) -->
+  <g transform="translate(670, 380)" filter="url(#shadow)">
+    <rect width="260" height="210" rx="6" fill="#1E293B" stroke="#3B82F6" stroke-width="1.5"/>
+    <path d="M 0 6 A 6 6 0 0 1 6 0 L 254 0 A 6 6 0 0 1 260 6 L 260 28 L 0 28 Z" fill="url(#headerGradCore)"/>
+    <text x="12" y="20" font-size="13" font-weight="bold" fill="#FFFFFF">Seat [Auditorium Asset]</text>
+    <g font-size="11" fill="#E2E8F0" transform="translate(12, 45)">
+      <text y="0" font-weight="bold" fill="#FBBF24">🔑 Seat_ID : INT [PK]</text>
+      <text y="18" fill="#60A5FA">🔗 Screen_ID : INT [FK]</text>
+      <text y="36">Row_Letter : CHAR(2)</text>
+      <text y="54">Seat_Number : INT</text>
+      <text y="72">Seat_Tier : VARCHAR(20)</text>
+      <text y="90">Is_Recliner : BIT</text>
+      <text y="108">Has_Wheelchair_Access : BIT</text>
+      <text y="126">Operational_Status : VARCHAR(20)</text>
+    </g>
+  </g>
+
+  <!-- TABLE 7: Movie (Top Center Right) -->
+  <g transform="translate(980, 120)" filter="url(#shadow)">
+    <rect width="260" height="230" rx="6" fill="#1E293B" stroke="#3B82F6" stroke-width="1.5"/>
+    <path d="M 0 6 A 6 6 0 0 1 6 0 L 254 0 A 6 6 0 0 1 260 6 L 260 28 L 0 28 Z" fill="url(#headerGradCore)"/>
+    <text x="12" y="20" font-size="13" font-weight="bold" fill="#FFFFFF">Movie [Catalog]</text>
+    <g font-size="11" fill="#E2E8F0" transform="translate(12, 45)">
+      <text y="0" font-weight="bold" fill="#FBBF24">🔑 Movie_ID : INT [PK]</text>
+      <text y="18">Title : VARCHAR(100)</text>
+      <text y="36">Genre : VARCHAR(40)</text>
+      <text y="54">Duration_Minutes : INT</text>
+      <text y="72">Age_Rating : VARCHAR(10)</text>
+      <text y="90">Release_Date : DATE</text>
+      <text y="108">Director_Name : VARCHAR(80)</text>
+      <text y="126">Distributor : VARCHAR(80)</text>
+      <text y="144">IMDb_Score : DECIMAL(3,1)</text>
+      <text y="162">Is_Current_Release : BIT</text>
+    </g>
+  </g>
+
+  <!-- TABLE 8: Screen (Superclass - Center Right) -->
+  <g transform="translate(980, 380)" filter="url(#shadow)">
+    <rect width="260" height="230" rx="6" fill="#1E293B" stroke="#10B981" stroke-width="2"/>
+    <path d="M 0 6 A 6 6 0 0 1 6 0 L 254 0 A 6 6 0 0 1 260 6 L 260 28 L 0 28 Z" fill="url(#headerGradSub)"/>
+    <text x="12" y="20" font-size="13" font-weight="bold" fill="#FFFFFF">Screen [SUPERCLASS]</text>
+    <g font-size="11" fill="#E2E8F0" transform="translate(12, 45)">
+      <text y="0" font-weight="bold" fill="#FBBF24">🔑 Screen_ID : INT [PK]</text>
+      <text y="18">Screen_Name : VARCHAR(50)</text>
+      <text y="36">Screen_Type : VARCHAR(30) [DISJOINT]</text>
+      <text y="54">Total_Seating_Capacity : INT</text>
+      <text y="72">Sound_System_Spec : VARCHAR(50)</text>
+      <text y="90">Projector_Resolution : VARCHAR(30)</text>
+      <text y="108">Screen_Dimensions : VARCHAR(30)</text>
+      <text y="126">Cleaning_Turnaround : INT</text>
+      <text y="144">Air_Conditioning_Zone : VARCHAR(30)</text>
+      <text y="162">Is_Active : BIT</text>
+    </g>
+  </g>
+
+  <!-- SUBCLASSES: 4 Subclasses of Screen (Row along Y=650) -->
+  <!-- Subclass 1: IMAXScreen -->
+  <g transform="translate(60, 650)" filter="url(#shadow)">
+    <rect width="250" height="190" rx="6" fill="#1E293B" stroke="#14B8A6" stroke-width="1.5"/>
+    <path d="M 0 6 A 6 6 0 0 1 6 0 L 244 0 A 6 6 0 0 1 250 6 L 250 28 L 0 28 Z" fill="url(#headerGradSub)"/>
+    <text x="12" y="20" font-size="12" font-weight="bold" fill="#FFFFFF">IMAXScreen [Subclass 1]</text>
+    <g font-size="11" fill="#E2E8F0" transform="translate(12, 45)">
+      <text y="0" font-weight="bold" fill="#FBBF24">🔑 Screen_ID : INT [PK, FK]</text>
+      <text y="18">Laser_Gen_Model : VARCHAR(40)</text>
+      <text y="36">Aspect_Ratio : VARCHAR(15)</text>
+      <text y="54">Has_Custom_Tuning : BIT</text>
+      <text y="72">Curvature_Radius_Meters : DECIMAL(5,2)</text>
+      <text y="90">Max_Luminance_Nits : INT</text>
+      <text y="108">Dual_Laser_Installed : BIT</text>
+      <text y="126">Certification_Expiry : DATE</text>
+    </g>
+  </g>
+
+  <!-- Subclass 2: GoldScreen -->
+  <g transform="translate(340, 650)" filter="url(#shadow)">
+    <rect width="250" height="190" rx="6" fill="#1E293B" stroke="#14B8A6" stroke-width="1.5"/>
+    <path d="M 0 6 A 6 6 0 0 1 6 0 L 244 0 A 6 6 0 0 1 250 6 L 250 28 L 0 28 Z" fill="url(#headerGradSub)"/>
+    <text x="12" y="20" font-size="12" font-weight="bold" fill="#FFFFFF">GoldScreen [Subclass 2]</text>
+    <g font-size="11" fill="#E2E8F0" transform="translate(12, 45)">
+      <text y="0" font-weight="bold" fill="#FBBF24">🔑 Screen_ID : INT [PK, FK]</text>
+      <text y="18">Lounge_Access_Included : BIT</text>
+      <text y="36">At_Seat_Service_Enabled : BIT</text>
+      <text y="54">Max_Butler_Staff : INT</text>
+      <text y="72">Recliner_Brand_Spec : VARCHAR(40)</text>
+      <text y="90">Complimentary_Drinks : VARCHAR(40)</text>
+      <text y="108">Private_Dining_Menu : VARCHAR(40)</text>
+      <text y="126">Heating_Massage_Seats : BIT</text>
+    </g>
+  </g>
+
+  <!-- Subclass 3: PremiumScreen -->
+  <g transform="translate(620, 650)" filter="url(#shadow)">
+    <rect width="250" height="190" rx="6" fill="#1E293B" stroke="#14B8A6" stroke-width="1.5"/>
+    <path d="M 0 6 A 6 6 0 0 1 6 0 L 244 0 A 6 6 0 0 1 250 6 L 250 28 L 0 28 Z" fill="url(#headerGradSub)"/>
+    <text x="12" y="20" font-size="12" font-weight="bold" fill="#FFFFFF">PremiumScreen [Subclass 3]</text>
+    <g font-size="11" fill="#E2E8F0" transform="translate(12, 45)">
+      <text y="0" font-weight="bold" fill="#FBBF24">🔑 Screen_ID : INT [PK, FK]</text>
+      <text y="18">Dolby_Atmos_Channels : VARCHAR(20)</text>
+      <text y="36">High_Frame_Rate_Capable : BIT</text>
+      <text y="54">Row_Pitch_Inches : INT</text>
+      <text y="72">Silver_Screen_Coating : VARCHAR(40)</text>
+      <text y="90">Laser_RGB_Engine : BIT</text>
+      <text y="108">Acoustic_Wall_Treatment : VARCHAR(40)</text>
+      <text y="126">Bass_Transducers_Fitted : BIT</text>
+    </g>
+  </g>
+
+  <!-- Subclass 4: SilverScreen -->
+  <g transform="translate(900, 650)" filter="url(#shadow)">
+    <rect width="250" height="190" rx="6" fill="#1E293B" stroke="#14B8A6" stroke-width="1.5"/>
+    <path d="M 0 6 A 6 6 0 0 1 6 0 L 244 0 A 6 6 0 0 1 250 6 L 250 28 L 0 28 Z" fill="url(#headerGradSub)"/>
+    <text x="12" y="20" font-size="12" font-weight="bold" fill="#FFFFFF">SilverScreen [Subclass 4]</text>
+    <g font-size="11" fill="#E2E8F0" transform="translate(12, 45)">
+      <text y="0" font-weight="bold" fill="#FBBF24">🔑 Screen_ID : INT [PK, FK]</text>
+      <text y="18">Economy_Tier_Class : VARCHAR(30)</text>
+      <text y="36">Standard_Projector_Model : VARCHAR(40)</text>
+      <text y="54">Is_3D_Compatible : BIT</text>
+      <text y="72">Seating_Layout_Type : VARCHAR(30)</text>
+      <text y="90">Aisle_Width_Meters : DECIMAL(4,2)</text>
+      <text y="108">Emergency_Exit_Count : INT</text>
+      <text y="126">Audio_Preset_Profile : VARCHAR(30)</text>
+    </g>
+  </g>
+
+  <!-- RIGHT COLUMN: Operations & Management (X: 1280 to 1880) -->
+  <!-- TABLE 13: Employee -->
+  <g transform="translate(1280, 120)" filter="url(#shadow)">
+    <rect width="270" height="230" rx="6" fill="#1E293B" stroke="#3B82F6" stroke-width="1.5"/>
+    <path d="M 0 6 A 6 6 0 0 1 6 0 L 264 0 A 6 6 0 0 1 270 6 L 270 28 L 0 28 Z" fill="url(#headerGradCore)"/>
+    <text x="12" y="20" font-size="13" font-weight="bold" fill="#FFFFFF">Employee [Staff]</text>
+    <g font-size="11" fill="#E2E8F0" transform="translate(12, 45)">
+      <text y="0" font-weight="bold" fill="#FBBF24">🔑 Employee_ID : INT [PK]</text>
+      <text y="18">First_Name : VARCHAR(50)</text>
+      <text y="36">Last_Name : VARCHAR(50)</text>
+      <text y="54">CNIC : VARCHAR(20) [UQ]</text>
+      <text y="72">Designation_Role : VARCHAR(40)</text>
+      <text y="90">Department : VARCHAR(40)</text>
+      <text y="108">Salary : DECIMAL(10,2)</text>
+      <text y="126">Hire_Date : DATE</text>
+      <text y="144">Shift_Type : VARCHAR(20)</text>
+      <text y="162">Emergency_Contact : VARCHAR(20)</text>
+    </g>
+  </g>
+
+  <!-- TABLE 14: Tuck_Shop -->
+  <g transform="translate(1590, 120)" filter="url(#shadow)">
+    <rect width="270" height="210" rx="6" fill="#1E293B" stroke="#3B82F6" stroke-width="1.5"/>
+    <path d="M 0 6 A 6 6 0 0 1 6 0 L 264 0 A 6 6 0 0 1 270 6 L 270 28 L 0 28 Z" fill="url(#headerGradCore)"/>
+    <text x="12" y="20" font-size="13" font-weight="bold" fill="#FFFFFF">Tuck_Shop [Concession Unit]</text>
+    <g font-size="11" fill="#E2E8F0" transform="translate(12, 45)">
+      <text y="0" font-weight="bold" fill="#FBBF24">🔑 Shop_ID : INT [PK]</text>
+      <text y="18">Shop_Name : VARCHAR(50)</text>
+      <text y="36">Floor_Level : INT</text>
+      <text y="54">Terminal_Count : INT</text>
+      <text y="72" fill="#60A5FA">🔗 Manager_ID : INT [FK]</text>
+      <text y="90">Opening_Time : TIME</text>
+      <text y="108">Closing_Time : TIME</text>
+      <text y="126">Daily_Revenue_Target : DECIMAL(10,2)</text>
+    </g>
+  </g>
+
+  <!-- TABLE 15: Concession_Order -->
+  <g transform="translate(1280, 380)" filter="url(#shadow)">
+    <rect width="270" height="230" rx="6" fill="#1E293B" stroke="#3B82F6" stroke-width="1.5"/>
+    <path d="M 0 6 A 6 6 0 0 1 6 0 L 264 0 A 6 6 0 0 1 270 6 L 270 28 L 0 28 Z" fill="url(#headerGradCore)"/>
+    <text x="12" y="20" font-size="13" font-weight="bold" fill="#FFFFFF">Concession_Order [Sale]</text>
+    <g font-size="11" fill="#E2E8F0" transform="translate(12, 45)">
+      <text y="0" font-weight="bold" fill="#FBBF24">🔑 Order_ID : INT [PK]</text>
+      <text y="18" fill="#60A5FA">🔗 Customer_ID : INT [FK]</text>
+      <text y="36" fill="#60A5FA">🔗 Shop_ID : INT [FK]</text>
+      <text y="54" fill="#60A5FA">🔗 Handled_By : INT [FK]</text>
+      <text y="72">Order_Timestamp : DATETIME</text>
+      <text y="90">Subtotal : DECIMAL(8,2)</text>
+      <text y="108">Tax_Amount : DECIMAL(6,2)</text>
+      <text y="126">Total_Amount : DECIMAL(8,2)</text>
+      <text y="144">Payment_Type : VARCHAR(30)</text>
+    </g>
+  </g>
+
+  <!-- TABLE 16: Concession_Item_Order -->
+  <g transform="translate(1590, 380)" filter="url(#shadow)">
+    <rect width="270" height="210" rx="6" fill="#1E293B" stroke="#EA580C" stroke-width="1.5"/>
+    <path d="M 0 6 A 6 6 0 0 1 6 0 L 264 0 A 6 6 0 0 1 270 6 L 270 28 L 0 28 Z" fill="url(#headerGradAssoc)"/>
+    <text x="12" y="20" font-size="13" font-weight="bold" fill="#FFFFFF">Concession_Item_Order [Line]</text>
+    <g font-size="11" fill="#E2E8F0" transform="translate(12, 45)">
+      <text y="0" font-weight="bold" fill="#FBBF24">🔑 Item_Order_ID : INT [PK]</text>
+      <text y="18" fill="#60A5FA">🔗 Order_ID : INT [FK]</text>
+      <text y="36">Item_Name : VARCHAR(60)</text>
+      <text y="54">Category : VARCHAR(30)</text>
+      <text y="72">Quantity : INT</text>
+      <text y="90">Unit_Price : DECIMAL(6,2)</text>
+      <text y="108">Line_Total : DECIMAL(8,2)</text>
+      <text y="126">Prep_Status : VARCHAR(20)</text>
+    </g>
+  </g>
+
+  <!-- TABLE 17, 18, 19: Parking, Security_Checkpoint, Movie_Review (Bottom Right Row) -->
+  <g transform="translate(1200, 650)" filter="url(#shadow)">
+    <rect width="215" height="190" rx="6" fill="#1E293B" stroke="#3B82F6" stroke-width="1.5"/>
+    <path d="M 0 6 A 6 6 0 0 1 6 0 L 209 0 A 6 6 0 0 1 215 6 L 215 28 L 0 28 Z" fill="url(#headerGradCore)"/>
+    <text x="10" y="20" font-size="12" font-weight="bold" fill="#FFFFFF">Parking [Facility]</text>
+    <g font-size="10.5" fill="#E2E8F0" transform="translate(10, 45)">
+      <text y="0" font-weight="bold" fill="#FBBF24">🔑 Parking_ID : INT [PK]</text>
+      <text y="17" fill="#60A5FA">🔗 Customer_ID : INT [FK]</text>
+      <text y="34" fill="#60A5FA">🔗 Attendant_ID : INT [FK]</text>
+      <text y="51">Slot_Number : VARCHAR(15)</text>
+      <text y="68">Vehicle_Plate : VARCHAR(20)</text>
+      <text y="85">Entry_Time : DATETIME</text>
+      <text y="102">Exit_Time : DATETIME</text>
+      <text y="119">Parking_Fee : DECIMAL(6,2)</text>
+    </g>
+  </g>
+
+  <g transform="translate(1435, 650)" filter="url(#shadow)">
+    <rect width="220" height="190" rx="6" fill="#1E293B" stroke="#3B82F6" stroke-width="1.5"/>
+    <path d="M 0 6 A 6 6 0 0 1 6 0 L 214 0 A 6 6 0 0 1 220 6 L 220 28 L 0 28 Z" fill="url(#headerGradCore)"/>
+    <text x="10" y="20" font-size="12" font-weight="bold" fill="#FFFFFF">Security_Checkpoint</text>
+    <g font-size="10.5" fill="#E2E8F0" transform="translate(10, 45)">
+      <text y="0" font-weight="bold" fill="#FBBF24">🔑 Checkpoint_ID : INT [PK]</text>
+      <text y="17" fill="#60A5FA">🔗 Guard_ID : INT [FK]</text>
+      <text y="34">Gate_Location : VARCHAR(50)</text>
+      <text y="51">Metal_Detector_Status : VARCHAR(20)</text>
+      <text y="68">Scanner_Model : VARCHAR(40)</text>
+      <text y="85">Emergency_Alarm_Armed : BIT</text>
+      <text y="102">Last_Inspection_Date : DATE</text>
+      <text y="119">Active_Shift : VARCHAR(20)</text>
+    </g>
+  </g>
+
+  <g transform="translate(1675, 650)" filter="url(#shadow)">
+    <rect width="215" height="190" rx="6" fill="#1E293B" stroke="#3B82F6" stroke-width="1.5"/>
+    <path d="M 0 6 A 6 6 0 0 1 6 0 L 209 0 A 6 6 0 0 1 215 6 L 215 28 L 0 28 Z" fill="url(#headerGradCore)"/>
+    <text x="10" y="20" font-size="12" font-weight="bold" fill="#FFFFFF">Movie_Review [Feedback]</text>
+    <g font-size="10.5" fill="#E2E8F0" transform="translate(10, 45)">
+      <text y="0" font-weight="bold" fill="#FBBF24">🔑 Review_ID : INT [PK]</text>
+      <text y="17" fill="#60A5FA">🔗 Customer_ID : INT [FK]</text>
+      <text y="34" fill="#60A5FA">🔗 Movie_ID : INT [FK]</text>
+      <text y="51">Rating_Stars : INT</text>
+      <text y="68">Review_Title : VARCHAR(80)</text>
+      <text y="85">Review_Text : VARCHAR(500)</text>
+      <text y="102">Review_Date : DATE</text>
+      <text y="119">Helpful_Votes_Count : INT</text>
+    </g>
+  </g>
+
+  <!-- RELATIONSHIP CONNECTIONS -->
+  <g stroke="#60A5FA" stroke-width="1.8" fill="none" opacity="0.85">
+    <!-- Customer -> Phone_Number -->
+    <path d="M 185 350 L 185 380" marker-end="url(#fk-arrow)"/>
+    <!-- Customer -> Booking -->
+    <path d="M 310 180 L 360 180" marker-end="url(#fk-arrow)"/>
+    <!-- Booking -> Ticket -->
+    <path d="M 490 350 L 490 380" marker-end="url(#fk-arrow)"/>
+    <!-- Showtime -> Booking -->
+    <path d="M 670 180 L 620 180" marker-end="url(#fk-arrow)"/>
+    <!-- Movie -> Showtime -->
+    <path d="M 980 180 L 930 180" marker-end="url(#fk-arrow)"/>
+    <!-- Screen -> Showtime -->
+    <path d="M 980 440 L 800 440 L 800 350" marker-end="url(#fk-arrow)"/>
+    <!-- Screen -> Seat -->
+    <path d="M 980 480 L 930 480" marker-end="url(#fk-arrow)"/>
+    <!-- Seat -> Ticket -->
+    <path d="M 670 480 L 620 480" marker-end="url(#fk-arrow)"/>
+    
+    <!-- Screen to Subclasses Tree -->
+    <path d="M 1110 610 L 1110 630 L 185 630 L 185 650" stroke="#10B981" stroke-width="2" marker-end="url(#fk-arrow)"/>
+    <path d="M 465 630 L 465 650" stroke="#10B981" stroke-width="2" marker-end="url(#fk-arrow)"/>
+    <path d="M 745 630 L 745 650" stroke="#10B981" stroke-width="2" marker-end="url(#fk-arrow)"/>
+    <path d="M 1025 630 L 1025 650" stroke="#10B981" stroke-width="2" marker-end="url(#fk-arrow)"/>
+
+    <!-- Employee -> Tuck_Shop -->
+    <path d="M 1550 200 L 1590 200" marker-end="url(#fk-arrow)"/>
+    <!-- Tuck_Shop -> Concession_Order -->
+    <path d="M 1720 330 L 1720 355 L 1415 355 L 1415 380" marker-end="url(#fk-arrow)"/>
+    <!-- Concession_Order -> Concession_Item_Order -->
+    <path d="M 1550 480 L 1590 480" marker-end="url(#fk-arrow)"/>
+  </g>
+
+  <!-- Legend Box -->
+  <g transform="translate(60, 900)" filter="url(#shadow)">
+    <rect width="1800" height="140" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+    <text x="25" y="30" font-size="14" font-weight="bold" fill="#F8FAFC">RELATIONAL DIAGRAM NOTATION &amp; SCHEMA METADATA</text>
+    <circle cx="35" cy="60" r="5" fill="#3B82F6"/>
+    <text x="50" y="64" font-size="12" fill="#E2E8F0"><tspan font-weight="bold">Core Relations (13 Entities):</tspan> Customer, Movie, Showtime, Seat, Booking, Ticket, Employee, Tuck_Shop, Concession_Order, Parking, Security_Checkpoint, Movie_Review</text>
+    
+    <circle cx="35" cy="85" r="5" fill="#10B981"/>
+    <text x="50" y="89" font-size="12" fill="#E2E8F0"><tspan font-weight="bold">EER Inheritance (1 Superclass + 4 Subclasses):</tspan> Screen (Superclass) &#8594; IMAXScreen, GoldScreen, PremiumScreen, SilverScreen (Option 8.1.A Mapping, Total Disjoint Specialization)</text>
+
+    <circle cx="35" cy="110" r="5" fill="#EA580C"/>
+    <text x="50" y="114" font-size="12" fill="#E2E8F0"><tspan font-weight="bold">Associative &amp; Weak Relations:</tspan> Phone_Number (1:M Multivalued to Customer), Concession_Item_Order (1:M Line Item Order Breakdown)</text>
+
+    <text x="1200" y="64" font-size="12" fill="#FBBF24">🔑 [PK] Primary Key (Identity, Unique, Not Null)</text>
+    <text x="1200" y="89" font-size="12" fill="#60A5FA">&#8594; [FK] Foreign Key with Referential Integrity (CASCADE/NO ACTION)</text>
+    <text x="1200" y="114" font-size="12" fill="#94A3B8">&#10004; All 19 Relations enforce &#8805; 10 attributes &amp; &#8805; 35 tuples</text>
+  </g>
+</svg>

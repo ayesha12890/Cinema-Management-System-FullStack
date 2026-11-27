@@ -226,7 +226,7 @@ def get_db_connection():
 def home():
     return jsonify({
         "project": "Cinema Management System API",
-        "author": "Ayesha Farooq (SAP ID: 70150025) & Group",
+        "author": "Ayesha Naz (SAP ID: 70180965) & Group (Ashhad Raza: 70181357, Ubaidullah Javed: 70180572)",
         "course": "BSCS CS-311 Database Systems",
         "institution": "The University of Lahore",
         "status": "Online",

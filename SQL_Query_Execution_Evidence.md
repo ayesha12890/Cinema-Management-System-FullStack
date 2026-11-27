@@ -1,6 +1,6 @@
 # BSCS Database Systems — SQL Query Execution Evidence Report
-**Course:** CS-311: Database Systems | **Instructor:** Miss Duaa-e-Nadeem  
-**Student Name:** Ayesha Farooq (SAP ID: 70150025) & Group  
+**Course:** CS-311: Database Systems | **Instructor:** Sadaf Ali  
+**Student Name:** Ayesha Naz (SAP ID: 70180965) & Group (Ashhad Raza: 70181357, Ubaidullah Javed: 70180572)  
 **Project Title:** Enhanced Cinema Management System (Full-Stack)  
 **DBMS Engine:** Microsoft SQL Server (T-SQL) & SQLite 3 Verification Engine  
 **Execution Status:** 100% Tested & Verified | 0 Syntax Errors | 100% Accurate Outputs  
@@ -62,10 +62,10 @@ SELECT Customer_ID, First_Name, Last_Name, Email, Membership_Type, City FROM Cus
 
 | Customer_ID | First_Name | Last_Name | Email | Membership_Type | City |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Ayesha | Farooq | ayesha.farooq@gmail.com | VIP | Lahore |
-| 2 | Arslan | Tariq | arslan.tariq@yahoo.com | Platinum | Lahore |
+| 1 | Ayesha | Naz | ayesha.naz@gmail.com | VIP | Lahore |
+| 2 | Ashhad | Raza | ashhad.raza@yahoo.com | Platinum | Lahore |
 | 5 | Zain | Ahmed | zain.ahmed@gmail.com | Gold | Lahore |
-| 9 | Zainab | Malik | zainab.m@gmail.com | Silver | Lahore |
+| 9 | Sana | Malik | sana.m@gmail.com | Silver | Lahore |
 | 12 | Omer | Javed | omer.javed@yahoo.com | Gold | Lahore |
 | 15 | Hina | Altaf | hina.altaf@gmail.com | Silver | Lahore |
 
@@ -195,7 +195,7 @@ SELECT Customer_ID, First_Name, Last_Name, Membership_Type, Loyalty_Points, Is_A
 
 | Customer_ID | First_Name | Last_Name | Membership_Type | Loyalty_Points | Is_Active |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Ayesha | Farooq | VIP | 450 | 1 |
+| 1 | Ayesha | Naz | VIP | 450 | 1 |
 | 13 | Mariam | Raza | VIP | 600 | 1 |
 | 21 | Nimra | Khalid | VIP | 530 | 1 |
 | 28 | Shahid | Afridi | VIP | 580 | 1 |
@@ -398,11 +398,11 @@ SELECT Customer_ID, First_Name, Last_Name, Email, City FROM Customer WHERE Email
 
 | Customer_ID | First_Name | Last_Name | Email | City |
 | --- | --- | --- | --- | --- |
-| 1 | Ayesha | Farooq | ayesha.farooq@gmail.com | Lahore |
+| 1 | Ayesha | Naz | ayesha.naz@gmail.com | Lahore |
 | 4 | Arslan | Mehmood | arslan.m@gmail.com | Islamabad |
 | 5 | Zain | Ahmed | zain.ahmed@gmail.com | Lahore |
 | 7 | Sara | Naveed | sara.naveed@gmail.com | Rawalpindi |
-| 9 | Zainab | Malik | zainab.m@gmail.com | Lahore |
+| 9 | Sana | Malik | sana.m@gmail.com | Lahore |
 | 10 | Usman | Sheikh | usman.sh@gmail.com | Gujranwala |
 
 ### Query #20 — Operator: `IN`
@@ -626,9 +626,9 @@ SELECT c.Customer_ID, c.First_Name, c.Last_Name, c.Email, b.Booking_ID, b.Total_
 
 | Customer_ID | First_Name | Last_Name | Email | Booking_ID | Total_Seats_Booked | Net_Payable | Booking_Channel |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Ayesha | Farooq | ayesha.farooq@gmail.com | 1 | 1 | 1740.0 | Online |
-| 2 | Arslan | Tariq | arslan.tariq@yahoo.com | 2 | 2 | 3480.0 | Box_Office |
-| 3 | Hassan | Ali | hassan.ali@outlook.com | 3 | 1 | 1566.0 | Online |
+| 1 | Ayesha | Naz | ayesha.naz@gmail.com | 1 | 1 | 1740.0 | Online |
+| 2 | Ashhad | Raza | ashhad.raza@yahoo.com | 2 | 2 | 3480.0 | Box_Office |
+| 3 | Ubaidullah | Javed | ubaidullah.j@outlook.com | 3 | 1 | 1566.0 | Online |
 | 4 | Arslan | Mehmood | arslan.m@gmail.com | 4 | 2 | 3480.0 | Box_Office |
 | 5 | Zain | Ahmed | zain.ahmed@gmail.com | 5 | 1 | 1740.0 | Online |
 | 6 | Hamza | Siddique | hamza.sid@hotmail.com | 6 | 2 | 3306.0 | Box_Office |
@@ -664,9 +664,9 @@ SELECT c.Customer_ID, c.First_Name, c.Last_Name, c.Membership_Type, r.Review_ID,
 
 | Customer_ID | First_Name | Last_Name | Membership_Type | Review_ID | Rating_Stars | Review_Title |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Ayesha | Farooq | VIP | 1 | 3 | Spectacular animation and fun humor! |
-| 2 | Arslan | Tariq | Platinum | 2 | 4 | Mind-bending cinematic masterpiece |
-| 3 | Hassan | Ali | Gold | 3 | 5 | Nolan at his absolute finest |
+| 1 | Ayesha | Naz | VIP | 1 | 3 | Spectacular animation and fun humor! |
+| 2 | Ashhad | Raza | Platinum | 2 | 4 | Mind-bending cinematic masterpiece |
+| 3 | Ubaidullah | Javed | Gold | 3 | 5 | Nolan at his absolute finest |
 | 4 | Arslan | Mehmood | Regular | 4 | 4 | Haunting and deeply moving performance |
 | 5 | Zain | Ahmed | Gold | 5 | 3 | Visual effects are out of this world |
 | 6 | Hamza | Siddique | Silver | 6 | 5 | Epic historical action thriller |
@@ -702,9 +702,9 @@ SELECT c.Customer_ID, c.First_Name, c.Last_Name, b.Booking_ID, b.Booking_Timesta
 
 | Customer_ID | First_Name | Last_Name | Booking_ID | Booking_Timestamp | Net_Payable | Payment_Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Ayesha | Farooq | 1 | 2024-12-02 14:15:00 | 1740.0 | Paid |
-| 2 | Arslan | Tariq | 2 | 2024-12-03 14:15:00 | 3480.0 | Paid |
-| 3 | Hassan | Ali | 3 | 2024-12-04 14:15:00 | 1566.0 | Paid |
+| 1 | Ayesha | Naz | 1 | 2024-12-02 14:15:00 | 1740.0 | Paid |
+| 2 | Ashhad | Raza | 2 | 2024-12-03 14:15:00 | 3480.0 | Paid |
+| 3 | Ubaidullah | Javed | 3 | 2024-12-04 14:15:00 | 1566.0 | Paid |
 | 4 | Arslan | Mehmood | 4 | 2024-12-05 14:15:00 | 3480.0 | Paid |
 | 5 | Zain | Ahmed | 5 | 2024-12-06 14:15:00 | 1740.0 | Paid |
 | 6 | Hamza | Siddique | 6 | 2024-12-07 14:15:00 | 3306.0 | Paid |
@@ -740,9 +740,9 @@ SELECT c.Customer_ID, c.First_Name, c.Last_Name, p.Parking_ID, p.Slot_Number, p.
 
 | Customer_ID | First_Name | Last_Name | Parking_ID | Slot_Number | Vehicle_Type | Total_Parking_Fee |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Ayesha | Farooq | 1 | P-02 | Car | 350.0 |
-| 2 | Arslan | Tariq | 2 | P-03 | SUV | 350.0 |
-| 3 | Hassan | Ali | 3 | P-04 | Motorcycle | 175.0 |
+| 1 | Ayesha | Naz | 1 | P-02 | Car | 350.0 |
+| 2 | Ashhad | Raza | 2 | P-03 | SUV | 350.0 |
+| 3 | Ubaidullah | Javed | 3 | P-04 | Motorcycle | 175.0 |
 | 4 | Arslan | Mehmood | 4 | P-05 | Van | 525.0 |
 | 5 | Zain | Ahmed | 5 | P-06 | EV | 350.0 |
 | 6 | Hamza | Siddique | 6 | P-07 | Car | 350.0 |
@@ -906,10 +906,10 @@ SELECT Customer_ID, First_Name, Last_Name, Email, Membership_Type FROM Customer 
 
 | Customer_ID | First_Name | Last_Name | Email | Membership_Type |
 | --- | --- | --- | --- | --- |
-| 2 | Arslan | Tariq | arslan.tariq@yahoo.com | Platinum |
-| 3 | Hassan | Ali | hassan.ali@outlook.com | Gold |
+| 2 | Ashhad | Raza | ashhad.raza@yahoo.com | Platinum |
+| 3 | Ubaidullah | Javed | ubaidullah.j@outlook.com | Gold |
 | 8 | Bilal | Khan | bilal.khan@live.com | Regular |
-| 9 | Zainab | Malik | zainab.m@gmail.com | Silver |
+| 9 | Sana | Malik | sana.m@gmail.com | Silver |
 | 26 | Taimoor | Baig | taimoor.baig@gmail.com | Platinum |
 
 ### Subquery #5 — Category: `Multiple-row Subquery (NOT IN)`
@@ -981,7 +981,7 @@ SELECT Customer_ID, First_Name, Last_Name, Email, City FROM Customer WHERE Custo
 
 | Customer_ID | First_Name | Last_Name | Email | City |
 | --- | --- | --- | --- | --- |
-| 2 | Arslan | Tariq | arslan.tariq@yahoo.com | Lahore |
+| 2 | Ashhad | Raza | ashhad.raza@yahoo.com | Lahore |
 
 ### Subquery #9 — Category: `Nested Subquery`
 **Business Scenario:** Find tuck shop items that are priced strictly higher than the average price of items in the 'Beverages' category.  
@@ -1052,7 +1052,7 @@ SELECT c.Customer_ID, c.First_Name, c.Last_Name, c.Membership_Type FROM Customer
 
 | Customer_ID | First_Name | Last_Name | Membership_Type |
 | --- | --- | --- | --- |
-| 2 | Arslan | Tariq | Platinum |
+| 2 | Ashhad | Raza | Platinum |
 | 4 | Arslan | Mehmood | Regular |
 | 6 | Hamza | Siddique | Silver |
 | 8 | Bilal | Khan | Regular |
@@ -1071,9 +1071,9 @@ SELECT c.Customer_ID, c.First_Name, c.Last_Name, c.Email FROM Customer c WHERE E
 
 | Customer_ID | First_Name | Last_Name | Email |
 | --- | --- | --- | --- |
-| 1 | Ayesha | Farooq | ayesha.farooq@gmail.com |
-| 2 | Arslan | Tariq | arslan.tariq@yahoo.com |
-| 3 | Hassan | Ali | hassan.ali@outlook.com |
+| 1 | Ayesha | Naz | ayesha.naz@gmail.com |
+| 2 | Ashhad | Raza | ashhad.raza@yahoo.com |
+| 3 | Ubaidullah | Javed | ubaidullah.j@outlook.com |
 | 4 | Arslan | Mehmood | arslan.m@gmail.com |
 | 5 | Zain | Ahmed | zain.ahmed@gmail.com |
 | 6 | Hamza | Siddique | hamza.sid@hotmail.com |
@@ -1179,9 +1179,9 @@ SELECT c.Customer_ID, c.First_Name, c.Last_Name, c.Membership_Type, (SELECT COUN
 
 | Customer_ID | First_Name | Last_Name | Membership_Type | Total_Tickets_Purchased |
 | --- | --- | --- | --- | --- |
-| 1 | Ayesha | Farooq | VIP | 1 |
-| 2 | Arslan | Tariq | Platinum | 1 |
-| 3 | Hassan | Ali | Gold | 1 |
+| 1 | Ayesha | Naz | VIP | 1 |
+| 2 | Ashhad | Raza | Platinum | 1 |
+| 3 | Ubaidullah | Javed | Gold | 1 |
 | 4 | Arslan | Mehmood | Regular | 1 |
 | 5 | Zain | Ahmed | Gold | 1 |
 | 6 | Hamza | Siddique | Silver | 1 |

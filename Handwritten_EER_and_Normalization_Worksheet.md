@@ -1,7 +1,7 @@
 # BSCS Database Systems — Term Project Handwritten Deliverables Guide
 **Course:** CS-311: Database Systems  
-**Instructor:** Miss Duaa-e-Nadeem  
-**Student Name:** Ayesha Farooq (SAP ID: 70150025) & Group  
+**Instructor:** Sadaf Ali  
+**Student Name:** Ayesha Naz (SAP ID: 70180965) & Group (Ashhad Raza: 70181357, Ubaidullah Javed: 70180572)  
 **Degree Program:** Bachelor of Science in Computer Science (BSCS 5th-A)  
 **Institution:** Department of Computer Science, The University of Lahore  
 **Project:** Enhanced Cinema Management System (Enterprise Full-Stack)
